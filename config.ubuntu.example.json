@@ -1,0 +1,59 @@
+{
+  "source_dir": "/srv/downloads/qbittorrent",
+  "movies_dir": "/mnt/library/movies",
+  "tv_dir": "/mnt/library/tv",
+  "tmdb_api_key": "",
+  "tmdb_language": "pt-BR",
+  "tmdb_fallback_language": "en-US",
+  "include_tmdb_tag": true,
+  "include_episode_title": true,
+  "transfer_subtitles": true,
+  "verify_integrity": "sha256",
+  "copy_chunk_size_mb": 4,
+  "same_filesystem_fast_move": true,
+  "dir_permissions": "0755",
+  "file_permissions": "0644",
+  "conflict_policy": "skip",
+  "min_video_size_mb": 30,
+  "min_file_age_seconds": 60,
+  "ignored_dirs": [
+    "temp",
+    "plex_organizer",
+    ".git",
+    "@eaDir",
+    ".Trash-1000",
+    "lost+found"
+  ],
+  "ignored_extensions": [
+    ".!qB",
+    ".part",
+    ".crdownload",
+    ".tmp",
+    ".downloading",
+    ".aria2"
+  ],
+  "video_extensions": [
+    ".mkv",
+    ".mp4",
+    ".avi",
+    ".mov",
+    ".m4v",
+    ".ts",
+    ".m2ts",
+    ".wmv",
+    ".webm"
+  ],
+  "subtitle_extensions": [
+    ".srt",
+    ".ass",
+    ".ssa",
+    ".vtt",
+    ".sub",
+    ".idx"
+  ],
+  "cleanup_empty_dirs": true,
+  "cleanup_junk_files": true,
+  "log_file": "logs/plex_organizer.log",
+  "cache_file": "data/tmdb_cache.json",
+  "lock_file": "data/plex_organizer.lock"
+}

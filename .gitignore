@@ -1,0 +1,22 @@
+# Configuração ativa (contém caminhos pessoais e chave/token do TMDB)
+config.json
+
+# Logs e arquivos de estado em tempo de execução
+logs/
+*.log*
+data/
+*.part_transfer
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

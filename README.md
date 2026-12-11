@@ -4,7 +4,7 @@ Automação em **Python 3.10+** (sem dependências externas obrigatórias — ap
 
 Funciona nativamente tanto no **Windows** (Agendador de Tarefas) quanto no **Ubuntu Server / Linux** (`systemd` timer ou `cron`).
 
----
+--- 
 
 ## Principais recursos
 
